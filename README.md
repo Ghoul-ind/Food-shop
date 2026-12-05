@@ -25,7 +25,7 @@ A brief description of what this project does and who it's for
 -I faced many problems durning the devlopment of the website such as Ui,Scripts.
 <img width="1917" height="866" alt="Screenshot 2026-12-05 153042" src="https://github.com/user-attachments/assets/919e9fbe-4a09-42e1-97a5-01d6e3785a2c" />
 
--But finnaly i manged to make the Website there are still many things to do.
+-But finally i manged to make the Website there are still many things to do.
 -
 Thank you for reading.
 
