@@ -1,0 +1,599 @@
+.downsection {
+    
+    background: linear-gradient(to right, orange, rgb(249, 72, 1));
+}
+    .uppersection {
+        background-color: rgb(222, 85, 85);
+        
+    }
+        .uptodownsquarefirst {
+            width: 200px;
+            height:  180px;
+            border-radius: 10px;
+            background-color: orangered;
+        
+        }
+
+           .uptodownsquaresecond {
+            width: 200px;
+            height:  180px;
+            border-radius: 10px;
+            background-color: orangered;
+            justify-content: center;  
+        }
+        .uptodownsquarethird {
+                 width: 200px;
+            height:  180px;
+            border-radius: 10px;
+            background-color: orangered;
+            justify-content: center;  
+        }
+        .uptodownsquarefourth {
+                  width: 200px;
+            height:  180px;
+            border-radius: 10px;
+            background-color: orangered;
+            justify-content: center;  
+        }
+        .uptodownsquarefifth {
+                   width: 200px;
+            height:  180px;
+            border-radius: 10px;
+            background-color: orangered;
+            justify-content: center;
+        }
+         .uptodownsquaresixth {
+                   width: 200px;
+            height:  180px;
+            border-radius: 10px;
+            background-color: orangered;
+            
+        }
+         .uptodownsquareseventh {
+              width: 200px;
+            height:  180px;
+            border-radius: 10px;
+            background-color: orangered;
+         }
+        .burger {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px; 
+        }
+            .pizza {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 30px;
+            }
+            .frenchfriessection {
+                display: flex;
+                justify-content: center;
+                align-items: flex-start;
+                gap: 30px;
+            }
+
+
+#maintitle {
+    text-align: left;
+    font-family: "press start 2p";
+    font-size: 10px;
+}   
+#burger {
+    text-align: center;
+}
+#addtocartbutton {
+   display: flex;
+   justify-content: flex-end;
+#cart {
+    display: flex;
+    background-color: red;
+    font-size: 20px;
+    border-radius: 10px;
+    outline: auto;
+    outline-color: rgb(222, 85, 85);
+}
+
+
+    color: white;
+    font-size: 30px;
+    border-radius: 10px;
+    border-color: red;
+}
+#vegburger {
+     font-size: 20px;
+    text-align: center;
+    font-family: 'press start 2p', Courier, monospace;
+}
+#indianburger {
+    font-size: 16px;
+    text-align: center;
+    font-family: 'press start 2p', Courier, monospace;
+}
+#pizza {
+    text-align: center
+}
+#vegburgerinfo {
+    text-align: center;
+}
+#Mcalootiki {
+    font-size: 16px;
+    text-align: center;
+    font-family: 'press start 2p', Courier, monospace;
+}
+
+#vegburgeraddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+.hungerkyasection {
+    background-color: rgb(50, 11, 11);
+}
+
+#burgernav {
+    outline-width: 10px;
+    font-size: 25px;
+    border-radius: 5px;
+    color: white;
+    background-color: rgba(55, 44, 44, 0.757)
+    
+}
+#doublepattyburger {
+    font-size: 16px;
+    text-align: center;
+    font-family: 'press start 2p', Courier, monospace;
+}
+#chickenburger {
+ font-size: 16px;
+    text-align: center;
+    font-family: 'press start 2p', Courier, monospace;
+}   
+#Hungerkya {
+    font-size: 35px;
+    text-align: center;
+    color: white;
+    font-family: 'bbh boglie static', Courier, monospace;
+}   
+
+#classicpizza {
+    font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}
+#cheesepizza {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}  
+#cheesepizza {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}   
+#cheesepizza {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}    
+#margheritapizza {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}    
+#pannerpizza {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}  
+#bbqchickenpizza {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}      
+#bbqchickenpizzainfo {
+    font-size: 14px;
+}
+#indianburgeraddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#mcalootikiburgeraddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#doublepattyburgeraddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#chickenburgeraddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#classicpizzaaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#chessepizzaaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#margheritapizzaaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#pannerpizzaaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#bbqchickenpizzaaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#frenchfriestitle {
+    text-align: center;
+    /* French fries section !!!! */
+}
+#classicfrenchfries {
+    font-size: 16.6px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}
+#periperifries {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}  
+#periperifrenchfries {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}   
+#cheesefrenchfries {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}    
+#masalafrenchfries {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}    
+#curlyfrenchfries {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}  
+#bbqchickenpizza {
+     font-size: 18px;
+    text-align: center;
+   
+    font-family: 'press start 2p', Courier, monospace;
+}      
+#bbqchickenpizzainfo {
+    font-size: 14px;
+}
+#indianburgeraddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#mcalootikiaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#doublepattyburgeraddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#chickenburgeraddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#classicpizzaaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#chessepizzaaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#margheritapizzaaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#pannerpizzaaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#bbqchickenpizzaaddtocart {
+    border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#frenchfriessection {
+    justify-content: center;
+}
+#classicfrenchfriesaddtocart {
+     border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#periperifrenchfriesaddtocart {
+     border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+
+}
+#cheesefrenchfriesaddtocart {
+     border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#masalafrenchfriesaddtocart {
+     border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#curlyfrenchfriesaddtocart {
+     border-radius: 10px;
+    font-size: 33px;
+    font-family: Courier, monospace 'prss start 2p'
+}
+#curlyfrenchfries {
+    font-size: 18.3 px;
+}
+#curlyfrenchfriesaddtocart:hover{
+    background-color: orangered;
+}
+#curlyfrenchfriesaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#curlyfrenchfriesaddtocart:hover{
+    background-color: orangered;
+}
+#curlyfrenchfriesaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+
+body ,.uppersection ,.hungerkyasection ,.burger , .pizza {
+    animation: fade-in 2s ease-in-out;
+}
+@keyframes fade-in{
+    from {
+        opacity: 0;
+       
+    }
+    to {
+        opacity: 1;
+        
+    }
+}
+
+body{
+  background: linear-gradient(to right, orange, rgb(249, 72, 1));
+}
+
+.uptodownsquarefirst {
+    transition: transform 0.3s ease;
+}
+
+.uptodownsquarefirst:hover {
+    transform: scale(1.05);
+}
+.uptodownsquaresecond {
+    transition: transform 0.3s ease;
+}
+
+.uptodownsquaresecond:hover {
+    transform: scale(1.05);
+}
+.uptodownsquarethird {
+    transition: transform 0.3s ease;
+}
+
+.uptodownsquarethird:hover {
+    transform: scale(1.05);
+}
+.uptodownsquarefourth{
+    transition: transform 0.3s ease;
+}
+
+.uptodownsquarefourth:hover {
+    transform: scale(1.05);
+}
+.uptodownsquarefifth {
+    transition: transform 0.3s ease;
+}
+
+.uptodownsquarefifth:hover {
+    transform: scale(1.05);
+}
+.uptodownsquaresixth {
+    transition: transform 0.3s ease;
+}
+
+.uptodownsquaresixth:hover {
+    transform: scale(1.05);
+}
+.uptodownsquareseventh {
+    transition: transform 0.3s ease;
+}
+
+.uptodownsquareseventh:hover {
+    transform: scale(1.05);
+}
+.uppersection{
+    transition: transform 0.3s ease;
+}
+.uppersection:hover {
+    transform: scale(1.01);
+}
+.hungerkyasection{
+    transition: transform 0.3s ease;
+}
+.hungerkyasection:hover {
+    transform: scale(1.09);
+}
+#pizza{
+    transition: transform 0.3s ease;
+}
+#pizza:hover {
+    transform: scale(1.09);
+
+}
+#burger{
+    transition: transform 0.3s ease;
+}
+#burger:hover {
+    transform: scale(1.09);
+}
+#frenchfriestitle{
+    transition: transform 0.3s ease;
+}
+#frenchfriestitle:hover {
+    transform: scale(1.09);
+}
+.uptodownsquareseventh:hover {
+    box-shadow: 0 0 25px rgb(0, 0, 0);
+    transition: 0.3s ease;
+}
+.uptodownsquaresixth:hover {
+    box-shadow: 0 0 25px rgb(0, 0, 0);
+    transition: 0.3s ease;
+}
+.uptodownsquarefifth:hover {
+    box-shadow: 0 0 25px rgb(0, 0, 0);
+    transition: 0.3s ease;
+}
+.uptodownsquarefourth:hover {
+    box-shadow: 0 0 25px rgb(0, 0, 0);
+    transition: 0.3s ease;
+}
+.uptodownsquarethird:hover {
+    box-shadow: 0 0 25px rgb(0, 0, 0);
+    transition: 0.3s ease;
+}
+.uptodownsquaresecond:hover {
+    box-shadow: 0 0 25px rgb(0, 0, 0);
+    transition: 0.3s ease;
+}
+.uptodownsquarefirst:hover {
+    box-shadow: 0 0 25px rgb(0, 0, 0);
+    transition: 0.3s ease;
+}
+#masalafrenchfriesaddtocart:hover{
+    background-color: orangered;
+}
+#masalafrenchfriesaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#cheesefrenchfriesaddtocart:hover{
+    background-color: orangered;
+}
+#cheesefrenchfriesaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#periperifrenchfriesaddtocart:hover{
+    background-color: orangered;
+}
+#periperifrenchfriesaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#classicfrenchfriesaddtocart:hover{
+    background-color: orangered;
+}
+#classicfrenchfriesaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#bbqchickenpizzaaddtocart:hover{
+    background-color: orangered;
+}
+#bbqchickenpizzaaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#pannerpizzaaddtocart:hover{
+    background-color: orangered;
+}
+#pannerpizzaaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#margheritapizzaaddtocart:hover{
+    background-color: orangered;
+}
+#margheritapizzaaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#chessepizzaaddtocart:hover{
+    background-color: orangered;
+}
+#chessepizzaaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#classicpizzaaddtocart:hover{
+    background-color: orangered;
+}
+#classicpizzaaddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#chickenburgeraddtocart:hover{
+    background-color: orangered;
+}
+#chickenburgeraddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#doublepattyburgeraddtocart:hover{
+    background-color: orangered;
+}
+#doublepattyburgeraddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#mcalootikiburgeraddtocart:hover{
+    background-color: orangered;
+}
+#mcalootikiburgeraddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#indianburgeraddtocart:hover{
+    background-color: orangered;
+}
+#indianburgeraddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+#vegburgeraddtocart:hover{
+    background-color: orangered;
+}
+#vegburgeraddtocart:active{
+    background-color: rgb(240, 110, 4);
+}
+
