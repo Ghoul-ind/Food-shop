@@ -18,7 +18,7 @@
             width: 200px;
             height:  180px;
             border-radius: 10px;
-            background-color: orangered;
+           background-color: orangered;
             justify-content: center;  
         }
         .uptodownsquarethird {
@@ -612,4 +612,13 @@ body{
     text-align: center;
     font-size: 30px;
     color: white;
+}
+.uppersection {
+    background-image: url("https://static.vecteezy.com/system/resources/thumbnails/074/416/048/small_2x/colorful-flatlay-of-burgers-and-fresh-vegetables-on-bright-background-photo.jpeg");
+    background-size: cover;
+    
+}
+.downsection {
+    background-image: url("https://imgs.search.brave.com/Hv4TS4yedDZB0nWs2s3zWdVfbGFhCutwuQ8uhYRT71U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9waXp6YS13aXRo/LWZyZW5jaC1mcmll/cy1mcmllcy1rZXRj/aHVwLXRhYmxlXzEw/MTMzNjktMjkzNTMu/anBnP3NlbXQ9YWlz/X2h5YnJpZCZ3PTc0/MCZxPTgw");
+    background-size: stretch    ;
 }

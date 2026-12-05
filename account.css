@@ -16,7 +16,7 @@ body {
 #feedback,#yourname,#submitname,#submitfeedback {
     border-radius: 5px;
     font-size: 30px;
-    
+    background-color: orange;
 }
 #donelink {
     display: flex;
@@ -31,4 +31,10 @@ body {
 #username,#userfeedback  {
     text-align: center;
     font-size: 30px;
+    border-radius: 5px;
+}
+#submitname,#submitfeedback {
+    font-size: 30px;
+    border-radius: 5px;
+    background-color: rgb(240, 110, 4);
 }
