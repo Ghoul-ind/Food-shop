@@ -597,3 +597,19 @@ body{
     background-color: rgb(240, 110, 4);
 }
 
+#account {
+    
+    background-color: red;
+    font-size: 20px;
+    border-radius: 10px;
+    outline: auto;
+    outline-color: rgb(222, 85, 85);
+    text-decoration: none;
+    color: black;
+}
+#helloname {
+
+    text-align: center;
+    font-size: 30px;
+    color: white;
+}
