@@ -19,12 +19,12 @@ A brief description of what this project does and who it's for
 
 
 
-## Screenshots
+<img width="1898" height="865" alt="looks" src="https://github.com/user-attachments/assets/a9f743bc-be87-4d41-a0d0-36b5fd492052" />
 
-![ Screenshot]("C:\Users\iamta\Downloads\looks.jpg")
+
 -I faced many problems durning the devlopment of the website such as Ui,Scripts.
+<img width="1917" height="866" alt="Screenshot 2026-12-05 153042" src="https://github.com/user-attachments/assets/919e9fbe-4a09-42e1-97a5-01d6e3785a2c" />
 
-![ Screenshot](https://eu-central.storage.cloudconvert.com/tasks/7bbb398a-6bfc-4194-b316-91793a1b762a/Screenshot%202026-12-05%20115614.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Content-Sha256=UNSIGNED-PAYLOAD&X-Amz-Credential=cloudconvert-production%2F20261205%2Ffra%2Fs3%2Faws4_request&X-Amz-Date=20261205T161803Z&X-Amz-Expires=86400&X-Amz-Signature=86e837dfc139778a41bd32ff447dce8cc43385aba8ac6ddced3b2a6c0a90bb8f&X-Amz-SignedHeaders=host&response-content-disposition=inline%3B%20filename%3D%22Screenshot%202026-12-05%20115614.jpg%22&response-content-type=image%2Fjpeg&x-amz-checksum-mode=ENABLED&x-id=GetObject)
 -But finnaly i manged to make the Website there are still many things to do.
 -
 Thank you for reading.
