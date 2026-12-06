@@ -2,8 +2,7 @@
     background-color: brown;
 }
 body {
-     background: linear-gradient(to right, orange, rgb(249, 72, 1));
-}
+    background: linear-gradient(to right, black, rgb(249, 72, 1));}
 #accountdetailstitle {
     text-align: center;
 }
@@ -21,8 +20,7 @@ body {
 #donelink {
     display: flex;
     justify-content: center;
-    background-color: rgb(240, 110, 4);
-    font-size: 50px;
+    background: linear-gradient(to right, black, rgb(249, 72, 1));    font-size: 50px;
     text-decoration: none;
     outline: auto;
     color: black;

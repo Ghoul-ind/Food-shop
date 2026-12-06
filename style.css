@@ -622,3 +622,34 @@ body{
     background-image: url("https://imgs.search.brave.com/Hv4TS4yedDZB0nWs2s3zWdVfbGFhCutwuQ8uhYRT71U/rs:fit:860:0:0:0/g:ce/aHR0cHM6Ly9pbWcu/ZnJlZXBpay5jb20v/cHJlbWl1bS1waG90/by9waXp6YS13aXRo/LWZyZW5jaC1mcmll/cy1mcmllcy1rZXRj/aHVwLXRhYmxlXzEw/MTMzNjktMjkzNTMu/anBnP3NlbXQ9YWlz/X2h5YnJpZCZ3PTc0/MCZxPTgw");
     background-size: stretch    ;
 }
+.infoghoulsection {
+    background-color: black;
+}
+#infoghoulsectionname {
+    color: white;
+    font-family: "press start 2p", Courier, monospace;
+    text-align: center;
+}
+#infoforeveryone {
+    color: rgb(71, 71, 75);
+    font-family: "press start 2p", Courier, monospace;
+    text-align: center;
+}
+#infofromanywhere {
+    color: rgb(95, 71, 75);
+    font-family: "press start 2p", Courier, monospace;
+    text-align: center;
+}
+#infoghoulsectionlink {
+    display: flex;
+    justify-content: center;
+    color: white;
+    font-family: "press start 2p", Courier, monospace;
+    text-align: center;
+    text-decoration: underline;
+    text-decoration-color: white;
+    font-size: 30px;
+}
+.infoghoulsection {
+    background-color: black;
+}

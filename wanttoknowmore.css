@@ -1,0 +1,23 @@
+#uppersection {
+    background-color: white;
+}
+#wanttoknowmoretitle {
+    text-align: center;
+    font-family: "press start 2p", Courier, monospace;
+}
+#downsection {
+    background-color: black;
+}
+#knowmoreinfo {
+    color: white;
+}
+#knowmoreinfoul {
+    color: white;
+}
+#knowmoreinfocontact {
+    font-family: "press start 2p", Courier, monospace;
+    font-size: 20px;
+}
+body {
+    background-color: black;
+}
