@@ -21,3 +21,8 @@
 body {
     background-color: black;
 }
+#back {
+    color: white;
+    font-family: "press start 2p", Courier, monospace;
+    font-size: 20px;
+}
