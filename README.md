@@ -26,6 +26,11 @@ A brief description of what this project does and who it's for
 <img width="1917" height="866" alt="Screenshot 2026-12-05 153042" src="https://github.com/user-attachments/assets/919e9fbe-4a09-42e1-97a5-01d6e3785a2c" />
 
 -But finally i manged to make the Website there are still many things to do.
--
+
+## Update
+- I added new section of know more information
+
+<img width="1912" height="888" alt="Screenshot 2026-12-06 203543" src="https://github.com/user-attachments/assets/bc6091f9-5f7b-40fa-963e-ad88c8aea523" />
+
 Thank you for reading.
 
