@@ -3,6 +3,13 @@
 
 A brief description of what this project does and who it's for
 
+# Instruction
+- I dont think there is any need of instructions for the web because its so begineer friendly that anyone can understand.
+
+# AI Disclosure
+
+There is no use of ai in this project.
+- The  development of the web was completely made by me.
 
 ## Features
 
