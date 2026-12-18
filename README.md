@@ -4,7 +4,7 @@
 A brief description of what this project does and who it's for
 
 # Instruction
-- I dont think there is any need of instructions for the web because its so begineer friendly that anyone can understand.
+- A food website not fully functional ucancheck it the web.
 
 # AI Disclosure
 
@@ -20,9 +20,9 @@ There is no use of ai in this project.
 
 ## Journey
 
-- During development, I had to understand and apply HTML, CSS, and JavaScript concepts while building the project. I improved my knowledge through documentation, experimentation, and practical implementation.
-- Creating an attractive and user-friendly interface required multiple design adjustments. I experimented with colors, typography, spacing, and layouts to achieve a consistent visual style.
--Publishing the website and managing project files through GitHub and Cloudflare Pages required learning new deployment workflows. I worked through configuration and update issues to make the project accessible online.
+- While making the project i faced many html,css problem mostly css with positioning but doing this i learnt how to position it.
+- Creating an attractive layout was tuff but i did it by learning things i didnt knew.
+- I didnt even knew how to publish a website i had to learn the publishing part of the website. 
 
 
 
