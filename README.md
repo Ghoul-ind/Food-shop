@@ -16,7 +16,9 @@ There is no use of ai in this project.
 - Buy snacks/foods anytime
 - best quality food
 
-
+## Sections
+- Burger
+-ddddd
 
 ## Journey
 
