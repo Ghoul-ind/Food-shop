@@ -4,7 +4,7 @@
 A brief description of what this project does and who it's for
 
 # Instruction
-- A food website not fully functional ucancheck it the web.
+- A food website not fully functional u can check in the web.
 
 # AI Disclosure
 
@@ -18,6 +18,13 @@ There is no use of ai in this project.
 
 ## Sections
 - Burger - Lots of burger with different flavour and types.
+- Pizza - Different pizzas such as cheese,panner and more.
+- Fries - Classic french fries and prei prei with so many option to choose with.
+
+## Detail
+- This shop is mainly made by HTML,CSS and JavaScript.
+- It took me almost 10 hours to learn and program this.
+- I dont have a domain for this i will get a doamin from  thr project.
 
 ## Journey
 
