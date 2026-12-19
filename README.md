@@ -17,8 +17,7 @@ There is no use of ai in this project.
 - best quality food
 
 ## Sections
-- Burger
--ddddd
+- Burger - Lots of burger with different flavour and types.
 
 ## Journey
 
